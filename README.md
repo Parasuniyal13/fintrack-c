@@ -66,3 +66,22 @@ GitHub: https://github.com/Parasuniyal13
 
 ⭐ If you find this project interesting,
 consider giving it a star!
+## Project Screenshots
+
+### Main Menu
+![Main Menu](screenshots/mainmenu.png.png)
+
+### Add Income
+![Add Income](screenshots/addincome.png.png)
+
+### Add Expense
+![Add Expense](screenshots/addexpense.png.png)
+
+### Transaction History
+![Transactions](screenshots/transactions.png.png)
+
+### Financial Dashboard
+![Dashboard](screenshots/dashboard.png.png)
+
+### Monthly Report
+![Monthly Report](screenshots/monthlyreport.png.png)
